@@ -1,0 +1,27 @@
+{
+  "name": "シアイキロク｜試合のスコア・得点者・交代の記録",
+  "short_name": "シアイキロク",
+  "description": "チーム：背番号・名前・ポジション（名簿の貼り付け可）。試合：日付・相手・大会名・競技（サッカー／フットサル／ハンドボール／バスケット／バレー・卓球・バドなどのセット制／野球・ソフト）・前後半やクォーターの長さ・先発。記録：選手をタップして得",
+  "id": "/shiai-kiroku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
